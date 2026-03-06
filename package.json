@@ -1,0 +1,20 @@
+{
+  "name": "design-system-poc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Design System PoC with Stencil, Angular, React, and Turborepo",
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}
