@@ -1,0 +1,39 @@
+:root {
+  /* Colors */
+  --ds-color-primary: #2563eb;
+  --ds-color-primary-hover: #1d4ed8;
+  --ds-color-secondary: #64748b;
+  --ds-color-secondary-hover: #475569;
+  --ds-color-text: #ffffff;
+  --ds-color-text-inverse: #1e293b;
+  --ds-color-background: #f8fafc;
+  --ds-color-border: #e2e8f0;
+
+  /* Spacing */
+  --ds-spacing-xs: 4px;
+  --ds-spacing-sm: 8px;
+  --ds-spacing-md: 16px;
+  --ds-spacing-lg: 24px;
+  --ds-spacing-xl: 32px;
+
+  /* Border Radius */
+  --ds-radius-sm: 4px;
+  --ds-radius-md: 8px;
+  --ds-radius-lg: 12px;
+  --ds-radius-full: 9999px;
+
+  /* Typography */
+  --ds-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  --ds-font-size-sm: 12px;
+  --ds-font-size-md: 14px;
+  --ds-font-size-lg: 16px;
+  --ds-font-size-xl: 20px;
+
+  /* Transitions */
+  --ds-transition-fast: 150ms ease;
+  --ds-transition-normal: 250ms ease;
+
+  /* Shadows */
+  --ds-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --ds-shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
